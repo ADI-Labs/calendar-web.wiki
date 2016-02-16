@@ -14,9 +14,9 @@ In order to be able to work on the website, you'll need to become familiar with 
 <html>
   <body>
     <div id="content">
-      <h1>Welcome to Sabor's Website!</h1>
-      <p>Sabor is Columbia University's First Latino Dance Troupe</p>
-      <img src="./my-images-folder/team-photo.jpg"></img>
+      <h1>Welcome to Website!</h1>
+      <p>This is a paragraph</p>
+      <img src="./my-images-folder/the-photo.jpg"></img>
     </div>
   </body>
 </html>
@@ -45,12 +45,12 @@ Any time you visit any website, google, facebook, Columbia.edu, your browser is 
 <html>
   <body>
     <div id="content">
-      <h1>Welcome to Sabor's Website!</h1>
-      <p class="blue-stuff">Sabor is Columbia University's First Latino Dance Troupe</p>
+      <h1>Welcome to Website!</h1>
+      <p class="blue-stuff">Here is a paragraph</p>
       <div class="my-box">
         <p>Here is my box</p>
       </div>
-      <img src="./images/team-photo.jpg"></img>
+      <img src="./images/the-photo.jpg"></img>
     </div>
   </body>
 </html>
@@ -108,8 +108,8 @@ $ cd ~/workspace/
 Now you're going to use `clone` command of `git`. This will download all of the files from the specified 'repository' to the current directory.
 
 ```bash
-$ git clone https://github.com/sunyang713/sabor-website.git
-$ cd sabor-website/
+$ git clone https://github.com/ADI-Labs/calendar-web.git
+$ cd calendar-web/
 ```
 
 Our project uses a lot of external libraries and packages. These would normally need to be downloaded manually, organized manually, and referenced manually. Instead, we use *npm* (node-package-manager) to take care of everything. You'll need to download node.js with which npm will come prepackaged: https://nodejs.org/en/
@@ -152,11 +152,5 @@ $ git push -u origin js/my-new-feature
 ```
 
 Make a pull request, tag someone in a comment or poke someone on slack for review. Merge and delete branch when done.
-
-
-
-#### Deployment
-When you're absolutely confident and ready to deploy your changes live, follow the instructions [here](https://github.com/sunyang713/sabor-website/wiki/Deployment).
-
 
 
